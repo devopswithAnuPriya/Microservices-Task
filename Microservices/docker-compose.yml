@@ -1,0 +1,55 @@
+
+services:
+
+  # User Service
+  user-service:
+    build:
+      context: ./user-service
+      dockerfile: Dockerfile
+    container_name: user-container
+    ports:
+      - "3000:3000"
+    networks:
+      - microservices-network
+
+  # Product Service
+  product-service:
+    build:
+      context: ./product-service
+      dockerfile: Dockerfile
+    container_name: product-container
+    ports:
+      - "3001:3001"
+    networks:
+      - microservices-network
+
+  # Order Service
+  order-service:
+    build:
+      context: ./order-service
+      dockerfile: Dockerfile
+    container_name: order-container
+    ports:
+      - "3002:3002"
+    networks:
+      - microservices-network
+
+  # Gateway Service
+  gateway-service:
+    build:
+      context: ./gateway-service
+      dockerfile: Dockerfile
+    container_name: gateway-container
+    ports:
+      - "3003:3003"
+    networks:
+      - microservices-network
+    depends_on:
+      - user-service
+      - product-service
+      - order-service
+
+# Shared Docker network
+networks:
+  microservices-network:
+    driver: bridge
