@@ -153,19 +153,20 @@ networks:
 ## Step 4 checking all services running
 ![Docker Compose Build](images/4.png)
 ## Step 5 Test All Application
-![Docker Compose Build](images/5.png)
 ## Step 6 User Services
-![Docker Compose Build](images/6.png)
+![Docker Compose Build](images/5.png)
 ## Step 7 Product Services
-![Docker Compose Build](images/7.png)
+![Docker Compose Build](images/6.png)
 ## Step 8 Order Services
+![Docker Compose Build](images/7.png)
+## Step 9 Gateway services 
 
 ![Docker Compose Build](images/8.png)
-## Step 9 Gateway services 
+## Step 10 check end points
 
 ![Docker Compose Build](images/9.png)
 
-## Step 10 check end points 
+ 
 ![Docker Compose Build](images/10.png)
 ![Docker Compose Build](images/11.png)
 ![Docker Compose Build](images/12.png)
