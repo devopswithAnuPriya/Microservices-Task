@@ -9,9 +9,7 @@ User Service        3000 `app.js`
 Product Service     3001 `app.js`
 Order Service       3002 `app.js`
 Gateway Service     3003 `app.js`
-> **Note:** The assignment overview mentions three services, but the
-> provided deliverable structure includes `order-service`. This activity
-> includes all four services.
+
 2. Project Structure
 The `submission` directory should have this structure:
 ``` text
@@ -39,13 +37,9 @@ submission/
 ├── docker-compose.yml
 └── README.md
 ```
-The source files (`app.js` and `package.json`) are retained in each
-service folder. The Dockerfiles, Compose file, and README are added for
-containerization and documentation.
+
 3. Dockerfile Creation
-Create a file named `Dockerfile` in each service directory. The
-application is started directly with Node.js using `node app.js`; an
-`npm start` script is not required.
+Create a file named `Dockerfile` in each service directory.
 3.1 User Service --- `user-service/Dockerfile`
 ``` dockerfile
 FROM node:20-alpine
